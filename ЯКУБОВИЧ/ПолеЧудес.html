@@ -1,0 +1,126 @@
+<html>
+	<head>
+		<title>Мой проект</title>
+	</head>
+	
+	<body background="a.png">
+		<font color="cornsilk" size="5">
+			<div align="center">
+				<h1>ПОЛЕ ЧУДЕС</h1>
+				<h3>с Якубовичем</h3>
+				<img src="b.png" width="500px">
+				<p>Здравствуйте, Дамы и Господа!</p>
+				<p>Добро пожаловать на Поле Чудес! Сегодня наши участники будут бороться за АВТОМОБИЛЬ!! </p>
+				<p> Итак, вращайте барабаны!..</p>
+				<button onclick=quiz() style="width:400px; height:100px; border-radius:20px; background-image: linear-gradient(rgb(133, 2, 133), rgb(130, 90, 139), rgb(255, 187, 0) ); font-size:24px; font-weight: bold; color: rgb(255, 255, 255);">Выйграй Автомобиль!</button>
+                <button onclick=checkPrize() style="width:400px; height:100px; border-radius:20px; background-image: linear-gradient(rgb(204, 0, 0), rgb(77, 0, 0), rgb(0, 0, 0) ); font-size:24px; font-weight: bold; color: rgb(255, 255, 255);">Завершить игру</button>
+				<h6>Квантастика 2026</h6>
+				<script>
+                var score = 0;
+					function quiz() {
+                    alert("Вращайте Барабаны!")
+                var questions = [  
+                    {
+                question: "Слово: ав!_!_м___ь, Буква?\n(a) М\n(b) Д\n(c) Т \n(d) Р",
+                answer: "c" 
+                    },
+                    {
+                question: "Слово: авт_м___ь, готовы ли вы отгадать все слово? \n(a) Автамабаль\n(b) Автомобиль\n(c) Перфоратор\n(d) ЧТО?",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: !_!в__тира, Буква?\n(a) К\n(b) Н\n(c) Б \n(d) Т",
+                answer: "a"
+                    },
+                    {
+                question: "Слово: Кв!_!_тира, готовы ли вы отгадать все слово? \n(a) Ква\n(b)  Квота \n(c) Квартира \n(d) ЧТО?",
+                answer: "c"
+                    },
+                    {
+                question: "Слово: а_!_!г__, Буква? \n(a) И \n(b) И \n(c) Б \n(d) О",
+                answer: "d"
+                    },
+                    {
+                question: "Слово: а_ог!_!_, Буква?\n(a) Это вообще слово? \n(b) У \n(c) Д \n(d) А",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: а_огу_, готовы ли вы отгадать все слово? \n(a) ЭТО НЕ СЛОВО! \n(b) апельсин \n(c) амогус \n(d) амонгас",
+                answer: "c"
+                    },
+                    {
+                question: "Слово: аг__а, готовы ли вы отгадать все слово? \n(a) агуша \n(b) агага \n(c) гаггага \n(d) ЧТО?",
+                answer: "a"
+                    },
+                    {
+                question: "Слово: ог!_!___, Буква? \n(a) О\n(b) У\n(c) Ы \n(d) Я",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: огу___, готовы ли вы отгадать все слово? \n(a) огагаг\n(b) огурец\n(c) огурчик рик \n(d) Морти, я нога! Рик-нога!",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: ар_!_!_, Буква? \n(a) С\n(b) У\n(c) А\n(d) Ы",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: ар_у_, готовы ли вы отгадать все слово? \n(a) андрей\n(b друн\n(c) арун\n(d) арбуз",
+                answer: "d"
+                    },
+                    {
+                question: "Слово: ма___!_!, Буква? \n(a) М\n(b Ф\n(c) В\n(d) И",
+                answer: "a"
+                    },
+                    {
+                question: "Слово: ма_!_!_м, Буква? \n(a) Ц\n(b Ч\n(c) С\n(d) И",
+                answer: "c"
+                    },
+                    {
+                question: "Слово: ма_с_м, готовы ли вы отгадать все слово? \n(a)Мамикс\n(b)Максим\n(c)Макс\n(d)Мама",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: ма!_!__, Буква? \n(a)К\n(b)С\n(c)Л\n(d)Н",
+                answer: "b"
+                    },
+                    {
+                question: "Слово: мас_!_!, Буква? \n(a)К\n(b)Р\n(c)А\n(d)И",
+                answer: "c"
+                    },
+                    {
+                question: "Слово: мас_а, готовы ли вы отгадать все слово? \n(a)Масса \n(b)Морти\n(c)Макар\n(d)Что?",
+                answer: "a"
+                    },
+                    {
+                question: "Слово:Саве_ь_!_!, Буква? \n(a) Н\n(b) А\n(c) М\n(d) В",
+                answer: "d"
+                    },
+                    {
+                question: "Слово:Саве_ь_в, готовы ли вы отгадать все слово? \n(a)Савельев \n(b)Санандрес \n(c)Неувожение \n(d)ЧТО?",
+                answer: "a"
+                    },
+                ];  
+                for(let i=0; i < questions.length; i++) {
+                    var response = prompt(questions[i].question);
+                    if(response == questions[i].answer) {
+                        score=score+100
+                        alert("Правильно!!")
+                    } else {
+                        alert("Неверно!")
+                    }
+                }
+                alert("Игра закончена, у вас " + score + "/" + 2000 + "\n Другие участники: \n Аноним 1700 очков, \n ИванЗоло 1500 очков \n Flufixx 1300 очков \n Мамикс 1000 очков \n Мармок 700 очков \n Влад а4 400 очков \n Ян Топлес 0 очков" );
+                 }   
+                  function checkPrize() {
+    if (score > 1700) {
+      window.location.href = "Победа.html";
+    } else {
+      window.location.href = "Проигрыш.html";
+    }
+  }
+				</script>   
+			</div>
+		</font>		
+	</body>
+</html>
